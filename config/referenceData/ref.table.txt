@@ -1,0 +1,4 @@
+fname, lname, age
+John, Smith, 28
+James, Clark, 33
+May, Lark, 24
