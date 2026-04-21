@@ -299,7 +299,8 @@
   <value name="pipeline_option">0</value>
   <null name="originURI"/>
   <value name="modifiable">true</value>
-  <value name="is_public">false</value>
+  <value name="is_public">true</value>
+<value name="is_visible">true</value>
   <record name="$REFERENCE_DATA$" javaclass="com.wm.util.Values">
     <value name="name">table_v2</value>
     <value name="packageName">txtRefData</value>
